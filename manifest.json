@@ -1,0 +1,11 @@
+{
+  "name": "ExfilBuddy",
+  "short_name": "ExfilBuddy",
+  "description": "Unofficial teammate finder for MW4 DMZ players.",
+  "start_url": "/exfilbuddy/",
+  "scope": "/exfilbuddy/",
+  "display": "standalone",
+  "background_color": "#0a0b0d",
+  "theme_color": "#0a0b0d",
+  "icons": [{ "src": "/exfilbuddy/icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }]
+}
